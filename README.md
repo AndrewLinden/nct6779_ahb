@@ -3,7 +3,7 @@ Information and code to read nct6779d fan RPMs via AST2510 iLPC2AHB
 
 **The problem:** nct6779d fan RPMs are unavailable with linux hwmon nct6775 driver on motherboards pairing a Nuvoton NCT6779D Super I/O chip with an
 Aspeed AST2510 VGA chip. These boards are kinda lite versions of server/workstation boards where full Aspeed BMC chip like AST2500 is sustituted with the "only VGA" AST2510 variant.
-One of motherboards like this is the ASRock Rack B450D4U-V1LQ5
+One such motherboard is the ASRock Rack B450D4U-V1L / B450D4U-V1LQ5
 
 ### Why nct6775 reports 0 RPM
 
